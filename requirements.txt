@@ -1,0 +1,5 @@
+numpy
+scipy
+matplotlib>=3.7
+jupyterlab
+ipykernel
